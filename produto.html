@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tênis Ultra Boost | SportStore</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><span class="text-primary">SPORT</span>STORE</a>
+            <div class="ms-auto">
+                <a class="nav-link text-white" href="#"><i class="fas fa-shopping-cart"></i> Carrinho</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                <li class="breadcrumb-item"><a href="#">Calçados</a></li>
+                <li class="breadcrumb-item active">Tênis Ultra Boost</li>
+            </ol>
+        </nav>
+
+        <div class="row g-5">
+            <div class="col-md-6">
+                <div class="product-gallery">
+                    <img id="main-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" class="img-fluid rounded shadow" alt="Produto">
+                    <div class="d-flex mt-3 gap-2">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" class="img-thumbnail thumb active" style="width: 80px; cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=200" class="img-thumbnail thumb" style="width: 80px; cursor: pointer;">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=200" class="img-thumbnail thumb" style="width: 80px; cursor: pointer;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <h1 class="fw-bold">Tênis Ultra Boost Sport Plus</h1>
+                <p class="text-muted">Código: SS-202499</p>
+                
+                <div class="mb-4">
+                    <span class="h2 fw-bold text-primary">R$ 799,90</span>
+                    <p class="text-muted">ou 10x de R$ 79,99 sem juros</p>
+                </div>
+
+                <hr>
+
+                <div class="mb-4">
+                    <label class="form-label fw-bold">Selecione o Tamanho:</label>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-outline-dark size-btn">38</button>
+                        <button class="btn btn-outline-dark size-btn active">40</button>
+                        <button class="btn btn-outline-dark size-btn">42</button>
+                        <button class="btn btn-outline-dark size-btn">44</button>
+                    </div>
+                </div>
+
+                <div class="row g-3 align-items-center mb-4">
+                    <div class="col-auto">
+                        <input type="number" class="form-control" value="1" min="1" style="width: 80px;">
+                    </div>
+                    <div class="col">
+                        <button class="btn btn-primary btn-lg w-100">
+                            <i class="fas fa-shopping-bag me-2"></i> ADICIONAR AO CARRINHO
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card bg-light border-0">
+                    <div class="card-body">
+                        <p class="mb-1"><i class="fas fa-truck text-primary me-2"></i> Frete Grátis para todo o Brasil</p>
+                        <p class="mb-0"><i class="fas fa-undo text-primary me-2"></i> 30 dias para devolução gratuita</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <ul class="nav nav-tabs" id="productTab" role="tablist">
+                    <li class="nav-item">
+                        <button class="nav-link active fw-bold" data-bs-toggle="tab" data-bs-target="#desc">Descrição</button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link fw-bold" data-bs-toggle="tab" data-bs-target="#spec">Especificações</button>
+                    </li>
+                </ul>
+                <div class="tab-content p-4 border border-top-0 bg-white">
+                    <div class="tab-pane fade show active" id="desc">
+                        <p>O Tênis Ultra Boost Sport Plus oferece o máximo retorno de energia e conforto para suas corridas. Desenvolvido com tecnologia de ponta, sua malha respirável garante que seus pés fiquem secos durante todo o treino.</p>
+                        <ul>
+                            <li>Amortecimento responsivo</li>
+                            <li>Solado de borracha aderente</li>
+                            <li>Design ergonômico</li>
+                        </ul>
+                    </div>
+                    <div class="tab-pane fade" id="spec">
+                        <table class="table">
+                            <tr><th>Material</th><td>Sintético / Mesh</td></tr>
+                            <tr><th>Peso</th><td>280g (Varia por tamanho)</td></tr>
+                            <tr><th>Garantia</th><td>90 dias contra defeitos</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2024 SportStore - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Troca de imagem na galeria
+            $('.thumb').click(function() {
+                $('.thumb').removeClass('active border-primary');
+                $(this).addClass('active border-primary');
+                $('#main-img').attr('src', $(this).attr('src'));
+            });
+
+            // Seleção de tamanho
+            $('.size-btn').click(function() {
+                $('.size-btn').removeClass('btn-dark active').addClass('btn-outline-dark');
+                $(this).removeClass('btn-outline-dark').addClass('btn-dark active');
+            });
+        });
+    </script>
+</body>
+</html>

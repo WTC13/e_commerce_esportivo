@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta | SportStore</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><span class="text-primary">SPORT</span>STORE</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="list-group shadow-sm">
+                    <a href="#" class="list-group-item list-group-item-action active bg-primary border-primary">
+                        <i class="fas fa-box me-2"></i> Meus Pedidos
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fas fa-user me-2"></i> Meus Dados
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fas fa-map-marker-alt me-2"></i> Endereços
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body">
+                        <h4 class="fw-bold mb-4">Histórico de Pedidos</h4>
+                        
+                        <div class="order-card p-3 border rounded mb-3">
+                            <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                <div>
+                                    <span class="fw-bold">Pedido #98561</span>
+                                    <p class="text-muted small mb-0">Realizado em 12/01/2026</p>
+                                </div>
+                                <div class="text-end">
+                                    <span class="badge bg-warning text-dark">Aguardando Pagamento</span>
+                                    <p class="fw-bold text-primary mt-1 mb-0">R$ 799,90</p>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="pix-payment-box p-3 bg-white border rounded">
+                                <label class="small fw-bold text-muted d-block mb-1">Código da transação Pix</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control form-control-sm bg-light" id="pixCode" value="E08561701202601121543RVAIQJCCMQI" readonly>
+                                    <button class="btn btn-outline-primary btn-sm" onclick="copiarPix()">
+                                        <i class="fas fa-copy"></i> Copiar
+                                    </button>
+                                </div>
+                                <small class="text-info mt-2 d-block"><i class="fas fa-info-circle"></i> Pague via Pix para aprovação imediata.</small>
+                            </div>
+                        </div>
+
+                        <div class="order-card p-3 border rounded">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="fw-bold">Pedido #98420</span>
+                                    <p class="text-muted small mb-0">Realizado em 05/12/2025</p>
+                                </div>
+                                <div class="text-end">
+                                    <span class="badge bg-success">Entregue</span>
+                                    <p class="fw-bold text-primary mt-1 mb-0">R$ 129,00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        function copiarPix() {
+            var copyText = document.getElementById("pixCode");
+            copyText.select();
+            copyText.setSelectionRange(0, 99999);
+            navigator.clipboard.writeText(copyText.value);
+            
+            alert("Código Pix copiado com sucesso!");
+        }
+    </script>
+</body>
+</html>
