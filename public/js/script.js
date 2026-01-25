@@ -20,7 +20,7 @@ $(document).ready(function() {
                             <h5 class="card-title">${p.nome}</h5>
                             <p class="card-text fw-bold text-primary">R$ ${p.preco.toFixed(2)}</p>
                             <button class="btn btn-primary add-to-cart" data-id="${p.id}">
-                                <i class="fas fa-cart-plus"></i> Adicionar
+                                <i class="fas fa-cart-plus"></i> <a href="./produto.html" style="text-decoration: none; color: #ececec;">Adicionar</a>
                             </button>
                         </div>
                     </div>
@@ -61,4 +61,37 @@ $(document).ready(function() {
     }
 
     renderizarProdutos();
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const loginForm = document.getElementById('loginForm');
+
+    loginForm.addEventListener('submit', (e) => {
+        e.preventDefault(); // Impede o envio padrão do formulário
+
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+
+        // Validação simples
+        if (email && password) {
+            alert('Formulário enviado com sucesso! (Esta é uma simulação)');
+            // Aqui você faria uma requisição para a sua API de login
+            // Exemplo:
+            // fetch('/api/login', {
+            //     method: 'POST',
+            //     headers: { 'Content-Type': 'application/json' },
+            //     body: JSON.stringify({ email, password })
+            // })
+            // .then(response => response.json())
+            // .then(data => {
+            //     if (data.success) {
+            //         window.location.href = '/dashboard'; // Redireciona para a página principal
+            //     } else {
+            //         alert('E-mail ou senha incorretos.');
+            //     }
+            // });
+        } else {
+            alert('Por favor, preencha todos os campos.');
+        }
+    });
 });

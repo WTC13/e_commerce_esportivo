@@ -1,0 +1,94 @@
+:root {
+    --azul-esportivo: #0046be;
+    --preto: #121212;
+    --branco: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.bg-primary { background-color: var(--azul-esportivo) !important; }
+.text-primary { color: var(--azul-esportivo) !important; }
+
+.hero-section {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.card {
+    border: none;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.btn-primary {
+    background-color: var(--azul-esportivo);
+    border: none;
+    padding: 10px 25px;
+}
+
+.btn-primary:hover {
+    background-color: #00358e;
+}
+
+.navbar-brand span {
+    letter-spacing: 2px;
+}
+
+/* Estilos específicos para a página de produto */
+.breadcrumb-item a {
+    color: var(--azul-esportivo);
+    text-decoration: none;
+}
+
+.thumb.active {
+    border: 2px solid var(--azul-esportivo);
+}
+
+.nav-tabs .nav-link {
+    color: var(--preto);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--azul-esportivo) !important;
+}
+
+.product-gallery img {
+    transition: all 0.3s ease;
+}
+
+.size-btn {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.order-card {
+    background-color: #ffffff;
+    transition: border-color 0.3s;
+}
+
+.order-card:hover {
+    border-color: var(--azul-esportivo) !important;
+}
+
+.pix-payment-box {
+    border-left: 4px solid #ffc107 !important; /* Cor de atenção/pendente */
+}
+
+.badge {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+}
